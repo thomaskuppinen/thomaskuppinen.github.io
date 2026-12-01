@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T00:01:17+00:00",
+  "generatedAt": "2026-12-01T02:33:02+00:00",
   "sections": {
     "maxpreps": {
       "source": "MaxPreps",
@@ -64,27 +64,27 @@
       "source": "Hudl",
       "items": [
         {
+          "date": "Nov. 28, 2026",
+          "title": "3 Steals vs Chapel Hill",
+          "poster": "https://vg.hudl.com/p-highlights/User/28661626/6b0a2048d267666f3d8de046/1c037030_360.jpg?v=663C86A9E64CDF08",
+          "videoUrl": "https://vg.hudl.com/p-highlights/User/28661626/6b0a2048d267666f3d8de047/4069fb25_480.mp4?v=D504E79EE64CDF08",
+          "url": "https://www.hudl.com/video/3/28661626/6b0a2048d267666f3d8de047",
+          "cta": "Open on Hudl"
+        },
+        {
+          "date": "Nov. 24, 2026",
+          "title": "6 Three Pointers vs Sanderson",
+          "poster": "https://vg.hudl.com/p-highlights/User/28661626/6b053337457b27c9a3888f13/6a0292ad_360.jpg?v=89AA1285F749DF08",
+          "videoUrl": "https://vg.hudl.com/p-highlights/User/28661626/6b053337457b27c9a3888f14/4b934890_480.mp4?v=B415A180F749DF08",
+          "url": "https://www.hudl.com/video/3/28661626/6b053337457b27c9a3888f14",
+          "cta": "Open on Hudl"
+        },
+        {
           "date": "Feb. 25, 2026",
           "title": "4 Three Pointers vs Wakefield",
           "poster": "https://vg.hudl.com/p-highlights/User/28661626/699e89b97860e7176b136b39/8dfd76b1_360.jpg?v=2C230AF62F74DE08",
           "videoUrl": "https://vg.hudl.com/p-highlights/User/28661626/699e89b97860e7176b136b3a/94282b86_480.mp4?v=466D46EF2F74DE08",
           "url": "https://www.hudl.com/video/3/28661626/699e89b97860e7176b136b3a",
-          "cta": "Open on Hudl"
-        },
-        {
-          "date": "Feb. 23, 2026",
-          "title": "4 Three Pointers vs Leesville Road",
-          "poster": "https://vg.hudl.com/p-highlights/User/28661626/699c79ae7860e7176b0f6857/02f16e69_360.jpg?v=4B45C446F572DE08",
-          "videoUrl": "https://vg.hudl.com/p-highlights/User/28661626/699c79ae7860e7176b0f6859/8ea9b341_480.mp4?v=22ADD241F572DE08",
-          "url": "https://www.hudl.com/video/3/28661626/699c79ae7860e7176b0f6859",
-          "cta": "Open on Hudl"
-        },
-        {
-          "date": "Feb. 18, 2026",
-          "title": "Game Highlights vs Wakefield",
-          "poster": "https://vg.hudl.com/p-highlights/User/28661626/69952c7ff95a81a9a8789c1b/a5d1b03b_360.jpg?v=33ACCE5E9B6EDE08",
-          "videoUrl": "https://vg.hudl.com/p-highlights/User/28661626/69952c7ff95a81a9a8789c1d/8ab9d841_480.mp4?v=E4DC9C5A9B6EDE08",
-          "url": "https://www.hudl.com/video/3/28661626/69952c7ff95a81a9a8789c1d",
           "cta": "Open on Hudl"
         }
       ]
